@@ -1,12 +1,12 @@
 Welcome to the hemanthbitra-tests wiki!
 
-
+Create a commit-msg file using below command
 ```
 cd .git/hooks/
 touch commit-msg
 chmod +x commit-msg
 ```
-
+Below is the script for commit-msg
 ```bash
 #!/bin/sh
 #
